@@ -1,1 +1,2 @@
-# CS295R-finalproject
+There are no current things to be read for this project
+
